@@ -1,4 +1,4 @@
-# Hi, I'm Nemanja Stojanović 👋
+# Hi, I'm Nemanja Stojanović 
 
 **IT Engineer | Python Automation | Web Scraping | IT Support | Developer Tools**
 
@@ -14,7 +14,7 @@ My main interests are:
 
 ---
 
-## 🚀 Current Focus
+##  Current Focus
 
 Right now, I’m building and improving projects around:
 
@@ -27,7 +27,7 @@ I enjoy creating software that is useful, practical, and focused on solving ever
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Languages:** Python, Java
 - **Automation & Scraping:** Selenium, Python scripting
@@ -37,7 +37,7 @@ I enjoy creating software that is useful, practical, and focused on solving ever
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
 ### Ispravko
 A practical tool for Python code analysis, issue reporting, and workflow-friendly review.
@@ -50,7 +50,7 @@ A scraping workflow for collecting, filtering, and analyzing listings data.
 
 ---
 
-## 🎯 What I'm Looking For
+##  What I'm Looking For
 
 I’m currently growing my portfolio and open to opportunities related to:
 
@@ -63,7 +63,7 @@ I’m currently growing my portfolio and open to opportunities related to:
 
 ---
 
-## 🌍 Connect With Me
+##  Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/nemanjastojanovicit](https://www.linkedin.com/in/nemanjastojanovicit/)
 - **GitHub:** [github.com/Necilee](https://github.com/Necilee)
@@ -71,7 +71,7 @@ I’m currently growing my portfolio and open to opportunities related to:
 
 ---
 
-## 📈 Currently Working On
+##  Currently Working On
 
 - improving project presentation
 - organizing repositories
@@ -81,7 +81,7 @@ I’m currently growing my portfolio and open to opportunities related to:
 
 ---
 
-## ⚡ A Few More Things About Me
+##  A Few More Things About Me
 
 I like building useful systems, learning by doing, and turning ideas into working software.
 
